@@ -1,4 +1,5 @@
 Análisis Inteligente de Gastos Personales (2024-2026)
+
 📋 Descripción
 Este proyecto consiste en un ciclo completo de análisis de datos, desde la limpieza y tratamiento de datos crudos mediante Python, hasta la creación de un tablero de control interactivo en Power BI. El objetivo es identificar patrones de consumo, detectar anomalías y proyectar el flujo de caja.
 
